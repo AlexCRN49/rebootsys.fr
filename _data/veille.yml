@@ -1,43 +1,52 @@
 - source: CERT-FR - Avis
-  title: Vulnérabilité dans Sonicwall SonicOS (12 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1507/
-  date: Thu, 12 Nov 2026 00:00:00 +0000
+  title: Vulnérabilité dans VMware Tanzu (19 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1568/
+  date: Thu, 19 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Xen (12 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1508/
-  date: Thu, 12 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/
+  date: Thu, 19 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans les processeurs Intel (12 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1509/
-  date: Thu, 12 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans Progress WS_FTP Server (19 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1570/
+  date: Thu, 19 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Microsoft Edge (12 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1510/
-  date: Thu, 12 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans Laravel (19 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1571/
+  date: Thu, 19 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Microsoft Office (12 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1511/
-  date: Thu, 12 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans ClamAV (19 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1572/
+  date: Thu, 19 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Alertes
   title: Vulnérabilité dans Apple Mac OS X (24 juillet 2015)
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/
   date: Fri, 24 Jul 2015 00:00:00 +0000
 - source: CERT-FR - Alertes
-  title: '[MàJ] Vulnérabilité dans Fortinet FortiOS (09 février 2024)'
-  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-004/
-  date: Fri, 09 Feb 2024 00:00:00 +0000
-- source: CERT-FR - Alertes
   title: '[MàJ] Vulnérabilité dans Palo Alto Networks GlobalProtect (12 avril 2024)'
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/
   date: Fri, 12 Apr 2024 00:00:00 +0000
 - source: CERT-FR - Alertes
-  title: '[MàJ] Vulnérabilité dans les produits Check Point  (30 mai 2024)'
-  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-008/
-  date: Thu, 30 May 2024 00:00:00 +0000
-- source: CERT-FR - Alertes
   title: Vulnérabilité dans OpenSSH (01 juillet 2024)
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-009/
   date: Mon, 01 Jul 2024 00:00:00 +0000
+- source: CERT-FR - Alertes
+  title: Multiples vulnérabilités dans Roundcube (09 août 2024)
+  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-010/
+  date: Fri, 09 Aug 2024 00:00:00 +0000
+- source: CERT-FR - Alertes
+  title: Vulnérabilité dans SonicWall (10 septembre 2024)
+  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/
+  date: Tue, 10 Sep 2024 00:00:00 +0000
+- source: ANSSI - Actualités
+  title: L’ANSSI accompagne les organisations dans leur sécurisation
+  link: https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/
+  date: Mon, 23 Nov 2026 08:52:00 +0000
+- source: ANSSI - Actualités
+  title: Appel à projets national du NCC-FR « Soutien au développement de solutions
+    de cybersécurité »
+  link: https://cyber.gouv.fr/actualites/appel-a-projets-national-du-ncc-fr-soutien-au-developpement-de-solutions-de-cybersecurite/
+  date: Wed, 18 Nov 2026 07:00:00 +0000
 - source: ANSSI - Actualités
   title: Campagnes de déstabilisation et sabotage menées à l’encontre des intérêts
     français par la République islamique d’Iran
@@ -51,128 +60,114 @@
   title: 'ECSC 2026 : la Team France à Bochum'
   link: https://cyber.gouv.fr/actualites/ecsc-2026-la-team-france-a-bochum/
   date: Mon, 12 Oct 2026 07:03:00 +0000
-- source: ANSSI - Actualités
-  title: Résultat de l'appel à manifestation d‘intérêt – Sécurité des écosystèmes
-    de cybersécurité
-  link: https://cyber.gouv.fr/actualites/resultat-ami-sec/
-  date: Wed, 30 Sep 2026 10:00:00 +0000
-- source: ANSSI - Actualités
-  title: L’ANSSI publie le rapport d’incident sur les cyberattaques ayant touché la
-    DGFiP
-  link: https://cyber.gouv.fr/actualites/lanssi-publie-le-rapport-dincident-sur-les-cyberattaques-ayant-touche-la-dgfip/
-  date: Tue, 29 Sep 2026 10:00:00 +0000
 - source: IT-Connect
-  title: 'Erreur 0x80041008 : Microsoft corrige l’activation de Windows avec des mises
-    à jour hors bande'
-  link: https://www.it-connect.fr/windows-mise-a-jour-hors-bande-activation-slmgr-080041008/
-  date: Mon, 16 Nov 2026 13:56:55 +0000
+  title: Kudu, FluentCleaner, BleachBit, etc… Lequel choisir pour remplacer CCleaner
+    ?
+  link: https://www.it-connect.fr/alternative-ccleaner-logiciels-nettoyage/
+  date: Mon, 23 Nov 2026 17:00:00 +0000
 - source: IT-Connect
-  title: 'GTA 6 : comment 212 Go arrivent sur des millions de consoles sans saturer
-    Internet ?'
-  link: https://www.it-connect.fr/gta-6-prechargement-cdn-chiffrement/
-  date: Mon, 16 Nov 2026 09:55:46 +0000
+  title: 'Windows Admin Center vMode : la migration de VMware ESXi vers Hyper-V arrive
+    en préversion privée'
+  link: https://www.it-connect.fr/windows-admin-center-vmode-vm-conversion-vmware-hyper-v/
+  date: Mon, 23 Nov 2026 16:30:00 +0000
 - source: IT-Connect
-  title: 'Bon plan Geekom : les meilleures offres sur les mini-PC avant même le Black
-    Friday'
-  link: https://www.it-connect.fr/bon-plan-geekom-les-meilleures-offres-sur-les-mini-pc-avant-meme-le-black-friday/
-  date: Mon, 16 Nov 2026 07:00:00 +0000
+  title: 'Microsoft Edge : avec le Lockdown Mode, Microsoft veut bloquer les attaques'
+  link: https://www.it-connect.fr/edge-lockdown-mode-webgl-webgpu/
+  date: Mon, 23 Nov 2026 10:30:00 +0000
 - source: IT-Connect
-  title: 'Nextcloud Office Desktop : l’application de bureau basée sur Euro-Office
-    est disponible'
-  link: https://www.it-connect.fr/nextcloud-office-desktop-euro-office-disponible/
-  date: Mon, 16 Nov 2026 06:25:59 +0000
+  title: 'Black Friday GEEKOM : notre sélection d’offres sur les mini-PC, jusqu’à
+    30 % de réduction'
+  link: https://www.it-connect.fr/black-friday-geekom-notre-selection-doffres-sur-les-mini-pc-jusqua-30-de-reduction/
+  date: Mon, 23 Nov 2026 10:20:00 +0000
 - source: IT-Connect
-  title: 'Linux 7.4 : pour Linus Torvalds, les correctifs assistés par l’IA sont devenus
-    la norme'
-  link: https://www.it-connect.fr/linux-7-4-correctifs-ia-norme-torvalds/
-  date: Mon, 16 Nov 2026 05:58:44 +0000
+  title: 'GTA 6 sur PC : le projet Leonida tente de recompiler la version Xbox qui
+    a fuité'
+  link: https://www.it-connect.fr/gta-6-pc-leonida-fuite-xbox-cyberleek/
+  date: Mon, 23 Nov 2026 09:23:56 +0000
 - source: Korben
-  title: OpenAI lance Daybreak, des agents IA qui piratent vos applis pour les sécuriser
-  link: https://korben.info/openai-lance-daybreak-des-agents-ia-qui-piratent-vos-applis-pour-les-securiser.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Sun, 15 Nov 2026 10:26:21 +0100
+  title: Ultrahuman Ring Pro - cette bague connectée a (presque) remplacé mon Apple
+    Watch
+  link: https://korben.info/ultrahuman-ring-pro-cette-bague-connectee-a-presque-remplace-mon-apple-watch.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 23 Nov 2026 14:51:39 +0100
 - source: Korben
-  title: Vectors - Aiguilleur du ciel ze game !
-  link: https://korben.info/vectors-jeu-controle-aerien-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Sun, 15 Nov 2026 07:54:41 +0100
+  title: Spelunkr - La télé où l'on ne choisit plus ce qui passe
+  link: https://korben.info/spelunkr-tv-internet-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 23 Nov 2026 12:39:38 +0100
 - source: Korben
-  title: Stela - Le retour du Hackintosh ?
-  link: https://korben.info/stela-macos-pc-x86-hackintosh.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Sat, 14 Nov 2026 02:03:37 +0100
+  title: RDMA sur USB4 - Le cluster d'IA de Windows enfin possible
+  link: https://korben.info/rdma-usb4-windows-ia-locale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 23 Nov 2026 12:23:25 +0100
 - source: Korben
-  title: Agent-desktop pilote vos applis sans regarder l'écran
-  link: https://korben.info/agent-desktop.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Fri, 13 Nov 2026 11:57:03 +0100
+  title: Cambodge - Mon premier voyage en Asie
+  link: https://korben.info/cambodge-voyage-phnom-penh-francophonie.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 23 Nov 2026 11:13:38 +0100
 - source: Korben
-  title: Modern Web Guidance - Votre agent IA va enfin goûter au code web moderne
-  link: https://korben.info/modern-web-guidance-agents-web.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Thu, 12 Nov 2026 09:00:00 +0100
+  title: Morfo sème des forêts par drone sur d'anciennes mines
+  link: https://korben.info/morfo-drones-restauration-forets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 23 Nov 2026 06:40:12 +0100
 - source: ZDnet
-  title: '« Nous avons besoin de plus de testeurs » : trouver des bogues sous Linux,
-    c''est facile aujourd''hui, mais les corriger, c''est une autre histoire'
-  link: https://www.zdnet.fr/actualites/nous-avons-besoin-de-plus-de-testeurs-trouver-des-bogues-sous-linux-cest-facile-aujourdhui-mais-les-corriger-cest-une-autre-histoire-507943.htm#xtor=RSS-1
-  date: Mon, 16 Nov 2026 04:11:33 GMT
+  title: 4 Etats rejoignent le centre français pour l’IA de défense
+  link: https://www.zdnet.fr/actualites/4-etats-rejoignent-le-centre-francais-pour-lia-de-defense-508427.htm#xtor=RSS-1
+  date: Mon, 23 Nov 2026 04:11:55 GMT
 - source: ZDnet
-  title: Reddit lance une fonctionnalité d'avis alimentée par l'IA, avec 10 000 produits
-    pour commencer
-  link: https://www.zdnet.fr/actualites/reddit-lance-une-fonctionnalite-davis-alimentee-par-lia-avec-10-000-produits-pour-commencer-507937.htm#xtor=RSS-1
-  date: Mon, 16 Nov 2026 01:11:27 GMT
+  title: Nvidia réintègre Jensen Huang, l'action bondit de plus de 30 %
+  link: https://www.zdnet.fr/actualites/nvidia-reintegre-jensen-huang-laction-bondit-de-27-508435.htm#xtor=RSS-1
+  date: Mon, 23 Nov 2026 04:11:29 GMT
 - source: ZDnet
-  title: Vos montres connectées FitBit Versa et Sense perdront certaines fonctionnalités
-    ce mois-ci, ce qu'il faut savoir
-  link: https://www.zdnet.fr/actualites/vos-montres-connectees-fitbit-versa-et-sense-perdront-certaines-fonctionnalites-ce-mois-ci-ce-quil-faut-savoir-507933.htm#xtor=RSS-1
-  date: Mon, 16 Nov 2026 01:11:59 GMT
+  title: Votre PC est-il capable de faire tourner GTA VI ? Voici la configuration
+    minimale requise en termes de mémoire vive, de carte graphique et de processeur
+  link: https://www.zdnet.fr/actualites/votre-pc-est-il-capable-de-faire-tourner-gta-vi-voici-la-configuration-minimale-requise-en-termes-de-memoire-vive-de-carte-graphique-et-de-processeur-508426.htm#xtor=RSS-1
+  date: Mon, 23 Nov 2026 03:11:14 GMT
 - source: ZDnet
-  title: Vous souhaitez davantage de fonctionnalités d'IA dans Creator Studio ? Apple
-    pourrait vous facturer ce service
-  link: https://www.zdnet.fr/actualites/vous-souhaitez-davantage-de-fonctionnalites-dia-dans-creator-studio-apple-pourrait-vous-facturer-ce-service-507923.htm#xtor=RSS-1
-  date: Mon, 16 Nov 2026 01:11:57 GMT
+  title: Les faux téléchargements de GTA 6 pour PC inondent le Web, comment éviter
+    de se faire arnaquer
+  link: https://www.zdnet.fr/actualites/les-faux-telechargements-de-gta-6-pour-pc-inondent-le-web-comment-eviter-de-se-faire-arnaquer-508418.htm#xtor=RSS-1
+  date: Mon, 23 Nov 2026 12:11:54 GMT
 - source: ZDnet
-  title: J'ai verrouillé mon agent OpenClaw avec Claude Code, puis je l'ai mis au
-    défi de s'échapper
-  link: https://www.zdnet.fr/actualites/jai-verrouille-mon-agent-openclaw-avec-claude-code-puis-je-lai-mis-au-defi-de-sechapper-507915.htm#xtor=RSS-1
-  date: Mon, 16 Nov 2026 12:11:58 GMT
+  title: Signal bloque les captures d'écran pour cacher vos messages aux IA
+  link: https://www.zdnet.fr/actualites/signal-bloque-les-captures-decran-pour-cacher-vos-messages-aux-ia-508415.htm#xtor=RSS-1
+  date: Mon, 23 Nov 2026 12:11:35 GMT
 - source: BleepingComputer
-  title: Google warns that fully-automated AI attacks are coming soon
-  link: https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/
-  date: Mon, 16 Nov 2026 09:00:00 -0500
+  title: GlobeTopper loses $2.5 million after hackers steal $70k in gift cards
+  link: https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/
+  date: Mon, 23 Nov 2026 11:50:01 -0500
 - source: BleepingComputer
-  title: Australian retail giant Coles investigates cybersecurity incident
-  link: https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/
-  date: Mon, 16 Nov 2026 06:18:09 -0500
+  title: AI Agents Are Creating a Shared Responsibility Gap
+  link: https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/
+  date: Mon, 23 Nov 2026 10:00:10 -0500
 - source: BleepingComputer
-  title: Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets
-    better at finding bugs
-  link: https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/
-  date: Mon, 16 Nov 2026 06:00:00 -0500
+  title: Call center operator gets 8 years for helping scam 30,000 Americans
+  link: https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/
+  date: Mon, 23 Nov 2026 07:02:23 -0500
 - source: BleepingComputer
-  title: New NoisyTCP vulnerability lets attackers crash Linux servers
-  link: https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/
-  date: Mon, 16 Nov 2026 04:30:04 -0500
+  title: CISA flags critical Cisco RCE flaw as actively exploited in attacks
+  link: https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/
+  date: Mon, 23 Nov 2026 02:44:19 -0500
 - source: BleepingComputer
-  title: FBI warns ARTEX AI hacking tool is powering global cyberattacks
-  link: https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/
-  date: Sun, 15 Nov 2026 13:29:53 -0500
+  title: Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices
+  link: https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/
+  date: Sun, 22 Nov 2026 13:45:37 -0500
 - source: TheHackernews
-  title: Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover
-    Without Login
-  link: https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html
-  date: Mon, 16 Nov 2026 18:04:21 +0530
+  title: '⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a
+    Whole Lot of Shell Trouble'
+  link: https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html
+  date: Mon, 23 Nov 2026 20:40:48 +0530
 - source: TheHackernews
-  title: Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware
-  link: https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html
-  date: Mon, 16 Nov 2026 18:03:18 +0530
+  title: Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser
+    Definitions
+  link: https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html
+  date: Mon, 23 Nov 2026 18:52:20 +0530
 - source: TheHackernews
-  title: SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU
-    Activity
-  link: https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html
-  date: Mon, 16 Nov 2026 15:02:57 +0530
+  title: Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs
+    Without Warning
+  link: https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html
+  date: Mon, 23 Nov 2026 18:11:04 +0530
 - source: TheHackernews
-  title: Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps
-    for API Keys
-  link: https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html
-  date: Mon, 16 Nov 2026 13:04:21 +0530
+  title: N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation
+  link: https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html
+  date: Mon, 23 Nov 2026 17:58:09 +0530
 - source: TheHackernews
-  title: BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's
-    Code-Signing Server
-  link: https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html
-  date: Mon, 16 Nov 2026 12:23:34 +0530
+  title: Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated
+    RCE
+  link: https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html
+  date: Mon, 23 Nov 2026 14:41:56 +0530
