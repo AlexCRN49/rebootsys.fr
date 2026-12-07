@@ -1,35 +1,27 @@
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/
-  date: Tue, 17 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/
+  date: Mon, 30 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Vulnérabilité dans Google Chrome (24 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/
-  date: Tue, 24 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans Apache Struts (30 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/
+  date: Mon, 30 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Vulnérabilité dans Laravel (24 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/
-  date: Tue, 24 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans GLPI (30 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/
+  date: Mon, 30 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Postfix (24 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/
-  date: Tue, 24 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/
+  date: Tue, 01 Dec 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Traefik (24 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/
-  date: Tue, 24 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/
+  date: Tue, 01 Dec 2026 00:00:00 +0000
 - source: CERT-FR - Alertes
   title: Vulnérabilité dans Apple Mac OS X (24 juillet 2015)
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/
   date: Fri, 24 Jul 2015 00:00:00 +0000
-- source: CERT-FR - Alertes
-  title: '[MàJ] Vulnérabilité dans Palo Alto Networks GlobalProtect (12 avril 2024)'
-  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/
-  date: Fri, 12 Apr 2024 00:00:00 +0000
-- source: CERT-FR - Alertes
-  title: Vulnérabilité dans OpenSSH (01 juillet 2024)
-  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-009/
-  date: Mon, 01 Jul 2024 00:00:00 +0000
 - source: CERT-FR - Alertes
   title: Multiples vulnérabilités dans Roundcube (09 août 2024)
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-010/
@@ -38,6 +30,29 @@
   title: Vulnérabilité dans SonicWall (10 septembre 2024)
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/
   date: Tue, 10 Sep 2024 00:00:00 +0000
+- source: CERT-FR - Alertes
+  title: '[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)'
+  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-012/
+  date: Fri, 27 Sep 2024 00:00:00 +0000
+- source: CERT-FR - Alertes
+  title: Exploitations de vulnérabilités dans Ivanti Cloud Services Appliance (CSA)
+    (22 octobre 2024)
+  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-013/
+  date: Tue, 22 Oct 2024 00:00:00 +0000
+- source: ANSSI - Actualités
+  title: Retour sur la journée scientifique de l’INESIA
+  link: https://cyber.gouv.fr/actualites/retour-sur-la-journee-scientifique-de-linesia/
+  date: Mon, 07 Dec 2026 17:40:00 +0000
+- source: ANSSI - Actualités
+  title: Avis de l’ANSSI sur les publications récentes concernant les avancées permises
+    par l’IA et leur impact sur la cryptographie
+  link: https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/
+  date: Fri, 04 Dec 2026 10:01:00 +0000
+- source: ANSSI - Actualités
+  title: Résultats de l’enquête relative à la maturité des bénéficiaires de l’ANSSI
+    en matière d’open source
+  link: https://cyber.gouv.fr/actualites/resultats-enquete-maturite-beneficiaires-open-source/
+  date: Thu, 03 Dec 2026 08:39:00 +0000
 - source: ANSSI - Actualités
   title: L’ANSSI accompagne les organisations dans leur sécurisation
   link: https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/
@@ -47,127 +62,115 @@
     de cybersécurité »
   link: https://cyber.gouv.fr/actualites/appel-a-projets-national-du-ncc-fr-soutien-au-developpement-de-solutions-de-cybersecurite/
   date: Wed, 18 Nov 2026 07:00:00 +0000
-- source: ANSSI - Actualités
-  title: Campagnes de déstabilisation et sabotage menées à l’encontre des intérêts
-    français par la République islamique d’Iran
-  link: https://cyber.gouv.fr/actualites/campagnes-de-d%C3%A9stabilisation-et-sabotage-men%C3%A9es-%C3%A0-lencontre-des-int%C3%A9r%C3%AAts-fran%C3%A7ais-par-la-r%C3%A9publique-islamique-diran/
-  date: Mon, 09 Nov 2026 16:00:00 +0000
-- source: ANSSI - Actualités
-  title: Participation de l’ANSSI à l’European Cyber Week (ECW) 2026
-  link: https://cyber.gouv.fr/actualites/anssi-ecw-2026/
-  date: Mon, 09 Nov 2026 15:35:00 +0000
-- source: ANSSI - Actualités
-  title: 'ECSC 2026 : la Team France à Bochum'
-  link: https://cyber.gouv.fr/actualites/ecsc-2026-la-team-france-a-bochum/
-  date: Mon, 12 Oct 2026 07:03:00 +0000
 - source: IT-Connect
-  title: 'Purgatorius : une application open source pour faire le ménage dans votre
-    boîte Gmail'
-  link: https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/
-  date: Mon, 30 Nov 2026 17:00:00 +0000
+  title: 'Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à
+    l’Active Directory'
+  link: https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/
+  date: Mon, 07 Dec 2026 17:00:00 +0000
 - source: IT-Connect
-  title: 'Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort
-    sa première version'
-  link: https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/
-  date: Mon, 30 Nov 2026 16:27:00 +0000
+  title: TeamViewer bloque les nouvelles connexions vers ses clients vulnérables,
+    à cause d’une faille critique
+  link: https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/
+  date: Mon, 07 Dec 2026 15:49:26 +0000
 - source: IT-Connect
-  title: 'nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages
-    logiciels'
-  link: https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/
-  date: Mon, 30 Nov 2026 15:38:19 +0000
+  title: L’IA qui répond au téléphone et appelle vos clients fonctionne désormais
+    dans le standard
+  link: https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/
+  date: Mon, 07 Dec 2026 15:17:33 +0000
 - source: IT-Connect
-  title: 'Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques
-    contre le chiffrement'
-  link: https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/
-  date: Mon, 30 Nov 2026 07:44:14 +0000
+  title: Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet
+  link: https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/
+  date: Mon, 07 Dec 2026 13:44:08 +0000
 - source: IT-Connect
-  title: '4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes
-    sans authentification'
-  link: https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/
-  date: Mon, 30 Nov 2026 07:20:04 +0000
+  title: 'OutsideIn : la protection cachée de Windows 11 qui bloque même les admins
+    a déjà été contournée'
+  link: https://www.it-connect.fr/outsidein-windows-11-protection-processus/
+  date: Mon, 07 Dec 2026 12:36:00 +0000
 - source: Korben
-  title: Win4Wine - Le menu Démarrer de XP revient sous Linux
-  link: https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 30 Nov 2026 17:09:57 +0100
+  title: z86 - Le Pentium Pro est de retour sur FPGA
+  link: https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 07 Dec 2026 14:21:56 +0100
 - source: Korben
-  title: SimCity 2000 en natif sur Mac Silicon, sans Rosetta
-  link: https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 30 Nov 2026 14:11:13 +0100
+  title: Faille Exchange exploitée dans OWA - La parade et son piège
+  link: https://korben.info/exchange-zero-day-owa-mitigation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 07 Dec 2026 14:09:53 +0100
 - source: Korben
-  title: Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel
-  link: https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 30 Nov 2026 10:55:56 +0100
+  title: Synaptics tente de tuer Vino, le pilote libre pour DisplayLink
+  link: https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 07 Dec 2026 13:52:31 +0100
 - source: Korben
-  title: Kapitsa - Le moteur LLM local super rapide pour Apple Silicon
-  link: https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 30 Nov 2026 08:41:09 +0100
+  title: Télé Hisense - Le mouchard qui écoute ce que vous regardez
+  link: https://korben.info/hisense-vidaa-acr-nexxen.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 07 Dec 2026 09:34:30 +0100
 - source: Korben
-  title: Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl
-  link: https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 30 Nov 2026 08:11:58 +0100
+  title: Zimbra - Changer de mot de passe ne ferme pas la porte
+  link: https://korben.info/zimbra-failles-boites-mail.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 07 Dec 2026 09:21:29 +0100
 - source: ZDnet
-  title: Linus Torvalds s'emporte à propos d'un « correctif » de 41 000 lignes pour
-    le noyau Linux… avant de l'intégrer quand même
-  link: https://www.zdnet.fr/actualites/linus-torvalds-semporte-a-propos-dun-correctif-de-41-000-lignes-pour-le-noyau-linux-avant-de-lintegrer-quand-meme-508921.htm#xtor=RSS-1
-  date: Mon, 30 Nov 2026 07:11:25 GMT
+  title: 83% des entreprises suppriment des données pour réduire leurs coûts, et la
+    plupart le regrettent
+  link: https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1
+  date: Mon, 7 Dec 2026 04:12:33 GMT
 - source: ZDnet
-  title: 'ZDNET Morning 30/11/2026 : AWS ouvre ses puces Trainium aux datacenters
-    tiers, Framasoft dévoile sa feuille de route, La menace du shimming,...'
-  link: https://www.zdnet.fr/actualites/zdnet-morning-30-11-2026-aws-ouvre-ses-puces-trainium-aux-datacenters-tiers-framasoft-devoile-sa-feuille-de-route-la-menace-du-shimming-508907.htm#xtor=RSS-1
-  date: Mon, 30 Nov 2026 09:11:55 GMT
+  title: Le bug permettant d'obtenir de l'argent à l'infini dans GTA VI existe bel
+    et bien, mais probablement plus pour longtemps
+  link: https://www.zdnet.fr/actualites/le-bug-permettant-dobtenir-de-largent-a-linfini-dans-gta-vi-existe-bel-et-bien-mais-probablement-plus-pour-longtemps-509422.htm#xtor=RSS-1
+  date: Mon, 7 Dec 2026 04:12:56 GMT
 - source: ZDnet
-  title: Nvidia durcit ses règles d’attribution de GPU aux néoclouds
-  link: https://www.zdnet.fr/actualites/nvidia-durcit-ses-regles-dattribution-de-gpu-aux-neoclouds-508893.htm#xtor=RSS-1
-  date: Mon, 30 Nov 2026 09:11:35 GMT
+  title: 'Attention à toi, Whoop : les ventes du Fitbit Air sans écran et du Garmin
+    Cirqa battent tous les records'
+  link: https://www.zdnet.fr/actualites/attention-a-toi-whoop-les-ventes-du-fitbit-air-sans-ecran-et-du-garmin-cirqa-battent-tous-les-records-509419.htm#xtor=RSS-1
+  date: Mon, 7 Dec 2026 04:12:02 GMT
 - source: ZDnet
-  title: Amazon veut vendre ses puces Trainium à des tiers et défier Nvidia
-  link: https://www.zdnet.fr/actualites/amazon-veut-vendre-ses-puces-trainium-a-des-tiers-et-defier-nvidia-508890.htm#xtor=RSS-1
-  date: Mon, 30 Nov 2026 08:11:18 GMT
+  title: « YouTube Recap » est de retour et remonte jusqu'en 2020, comment consulter
+    le vôtre
+  link: https://www.zdnet.fr/actualites/youtube-recap-est-de-retour-et-remonte-jusquen-2020-comment-consulter-le-votre-509413.htm#xtor=RSS-1
+  date: Mon, 7 Dec 2026 03:12:06 GMT
 - source: ZDnet
-  title: 'Test CMF Speaker M de Nothing : une enceinte Bluetooth à 99 € qui surpasse
-    Bose et Sony'
-  link: https://www.zdnet.fr/actualites/test-cmf-speaker-m-de-nothing-une-enceinte-bluetooth-a-99-e-qui-surpasse-bose-et-sony-508850.htm#xtor=RSS-1
-  date: Sat, 28 Nov 2026 04:11:37 GMT
+  title: '« Collecter maintenant, décrypter plus tard » : l''avertissement sur la
+    cryptographie post-quantique expliqué (très) simplement'
+  link: https://www.zdnet.fr/actualites/collecter-maintenant-decrypter-plus-tard-lavertissement-sur-la-cryptographie-post-quantique-explique-tres-simplement-509401.htm#xtor=RSS-1
+  date: Mon, 7 Dec 2026 03:12:44 GMT
 - source: BleepingComputer
-  title: Hackers exploit critical WordPress WP Rocket flaw to breach sites
-  link: https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/
-  date: Mon, 30 Nov 2026 11:20:14 -0500
+  title: HashiCorp GitHub breach exposes keys used to publish software
+  link: https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+  date: Mon, 07 Dec 2026 13:25:28 -0500
 - source: BleepingComputer
-  title: AI agents can cut security corners—and you wouldn’t even notice
-  link: https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/
-  date: Mon, 30 Nov 2026 10:01:11 -0500
+  title: 'Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem'
+  link: https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/
+  date: Mon, 07 Dec 2026 10:00:10 -0500
 - source: BleepingComputer
-  title: Insurance provider Pacific Blue Cross investigates cyberattack
-  link: https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/
-  date: Mon, 30 Nov 2026 08:08:08 -0500
+  title: DoorDash hack allegedly exposed 274 million email addresses
+  link: https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/
+  date: Mon, 07 Dec 2026 09:51:42 -0500
 - source: BleepingComputer
-  title: AI-powered React2Keys campaign steals secrets from 400 organizations
-  link: https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
-  date: Mon, 30 Nov 2026 07:39:54 -0500
+  title: TeamViewer urges customers to patch max severity RCE chain
+  link: https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+  date: Mon, 07 Dec 2026 07:21:42 -0500
 - source: BleepingComputer
-  title: Com group leader gets 14.5 years for blackmailing young girls
-  link: https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/
-  date: Mon, 30 Nov 2026 06:24:10 -0500
+  title: NRG Energy discloses data breach exposing customer information
+  link: https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/
+  date: Mon, 07 Dec 2026 06:18:27 -0500
 - source: TheHackernews
-  title: New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
-  link: https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
-  date: Mon, 30 Nov 2026 23:23:41 +0530
+  title: AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
+  link: https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+  date: Mon, 07 Dec 2026 23:20:04 +0530
 - source: TheHackernews
-  title: GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate
-    Bandwidth-Sharing Apps
-  link: https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
-  date: Mon, 30 Nov 2026 22:08:52 +0530
+  title: '⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP
+    Servers and More'
+  link: https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
+  date: Mon, 07 Dec 2026 21:42:42 +0530
 - source: TheHackernews
-  title: easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key
-    Misuse Reported
-  link: https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
-  date: Mon, 30 Nov 2026 21:32:56 +0530
+  title: The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
+  link: https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
+  date: Mon, 07 Dec 2026 19:14:30 +0530
 - source: TheHackernews
-  title: '⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the
-    Encryption Backdoor Battle'
-  link: https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
-  date: Mon, 30 Nov 2026 20:46:38 +0530
+  title: TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code
+    Execution
+  link: https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+  date: Mon, 07 Dec 2026 18:26:26 +0530
 - source: TheHackernews
-  title: Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials
-  link: https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
-  date: Mon, 30 Nov 2026 17:53:02 +0530
+  title: Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus
+    Spyware
+  link: https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html
+  date: Mon, 07 Dec 2026 17:09:40 +0530
