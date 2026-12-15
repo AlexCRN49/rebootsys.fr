@@ -1,176 +1,180 @@
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/
-  date: Mon, 30 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/
+  date: Thu, 19 Nov 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Apache Struts (30 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/
-  date: Mon, 30 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/
+  date: Wed, 09 Dec 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans GLPI (30 novembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/
-  date: Mon, 30 Nov 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/
+  date: Wed, 09 Dec 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/
-  date: Tue, 01 Dec 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/
+  date: Wed, 09 Dec 2026 00:00:00 +0000
 - source: CERT-FR - Avis
-  title: Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)
-  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/
-  date: Tue, 01 Dec 2026 00:00:00 +0000
+  title: Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)
+  link: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/
+  date: Wed, 09 Dec 2026 00:00:00 +0000
 - source: CERT-FR - Alertes
   title: Vulnérabilité dans Apple Mac OS X (24 juillet 2015)
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/
   date: Fri, 24 Jul 2015 00:00:00 +0000
 - source: CERT-FR - Alertes
-  title: Multiples vulnérabilités dans Roundcube (09 août 2024)
-  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-010/
-  date: Fri, 09 Aug 2024 00:00:00 +0000
-- source: CERT-FR - Alertes
-  title: Vulnérabilité dans SonicWall (10 septembre 2024)
-  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/
-  date: Tue, 10 Sep 2024 00:00:00 +0000
-- source: CERT-FR - Alertes
-  title: '[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)'
-  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-012/
-  date: Fri, 27 Sep 2024 00:00:00 +0000
-- source: CERT-FR - Alertes
   title: Exploitations de vulnérabilités dans Ivanti Cloud Services Appliance (CSA)
     (22 octobre 2024)
   link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-013/
   date: Tue, 22 Oct 2024 00:00:00 +0000
+- source: CERT-FR - Alertes
+  title: '[MàJ] Multiples vulnérabilités dans Fortinet FortiManager (23 octobre 2024)'
+  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/
+  date: Wed, 23 Oct 2024 00:00:00 +0000
+- source: CERT-FR - Alertes
+  title: '[MàJ] Multiples vulnérabilités sur l''interface d''administration des équipements
+    Palo Alto Networks (15 novembre 2024)'
+  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-015/
+  date: Fri, 15 Nov 2024 00:00:00 +0000
+- source: CERT-FR - Alertes
+  title: '[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)'
+  link: https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-001/
+  date: Thu, 09 Jan 2025 00:00:00 +0000
 - source: ANSSI - Actualités
-  title: Retour sur la journée scientifique de l’INESIA
-  link: https://cyber.gouv.fr/actualites/retour-sur-la-journee-scientifique-de-linesia/
+  title: 'Cybersécurité des PME : le groupe de travail sur la cybersécurité du G7
+    renforce son engagement'
+  link: https://cyber.gouv.fr/actualites/g7-renforce-son-engagement-en-faveur-de-la-cybersecurite-tpe-pme/
+  date: Mon, 14 Dec 2026 08:29:00 +0000
+- source: ANSSI - Actualités
+  title: 'G7 : Bilan du groupe de travail sur la cybersécurité sous la présidence
+    de l’ANSSI'
+  link: https://cyber.gouv.fr/actualites/g7-bilan-du-groupe-de-travail/
+  date: Wed, 09 Dec 2026 10:50:00 +0000
+- source: ANSSI - Actualités
+  title: 'PANAME : Outil open‑source de la CNIL, Inria, PEReN & ANSSI pour mesurer
+    la confidentialité des IA'
+  link: https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/
+  date: Tue, 08 Dec 2026 15:34:00 +0000
+- source: ANSSI - Actualités
+  title: Retour sur la journée sur l’évaluation et la sécurité de l’IA organisée par
+    l’INESIA
+  link: https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia/
   date: Mon, 07 Dec 2026 17:40:00 +0000
 - source: ANSSI - Actualités
   title: Avis de l’ANSSI sur les publications récentes concernant les avancées permises
     par l’IA et leur impact sur la cryptographie
   link: https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/
   date: Fri, 04 Dec 2026 10:01:00 +0000
-- source: ANSSI - Actualités
-  title: Résultats de l’enquête relative à la maturité des bénéficiaires de l’ANSSI
-    en matière d’open source
-  link: https://cyber.gouv.fr/actualites/resultats-enquete-maturite-beneficiaires-open-source/
-  date: Thu, 03 Dec 2026 08:39:00 +0000
-- source: ANSSI - Actualités
-  title: L’ANSSI accompagne les organisations dans leur sécurisation
-  link: https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/
-  date: Mon, 23 Nov 2026 08:52:00 +0000
-- source: ANSSI - Actualités
-  title: Appel à projets national du NCC-FR « Soutien au développement de solutions
-    de cybersécurité »
-  link: https://cyber.gouv.fr/actualites/appel-a-projets-national-du-ncc-fr-soutien-au-developpement-de-solutions-de-cybersecurite/
-  date: Wed, 18 Nov 2026 07:00:00 +0000
 - source: IT-Connect
-  title: 'Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à
-    l’Active Directory'
-  link: https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/
-  date: Mon, 07 Dec 2026 17:00:00 +0000
+  title: 'iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs
+    ont pu être volés'
+  link: https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/
+  date: Mon, 14 Dec 2026 18:13:32 +0000
 - source: IT-Connect
-  title: TeamViewer bloque les nouvelles connexions vers ses clients vulnérables,
-    à cause d’une faille critique
-  link: https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/
-  date: Mon, 07 Dec 2026 15:49:26 +0000
+  title: 'SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing
+    au nom de 101 marques'
+  link: https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/
+  date: Mon, 14 Dec 2026 17:18:08 +0000
 - source: IT-Connect
-  title: L’IA qui répond au téléphone et appelle vos clients fonctionne désormais
-    dans le standard
-  link: https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/
-  date: Mon, 07 Dec 2026 15:17:33 +0000
+  title: 'Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init'
+  link: https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/
+  date: Mon, 14 Dec 2026 17:00:00 +0000
 - source: IT-Connect
-  title: Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet
-  link: https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/
-  date: Mon, 07 Dec 2026 13:44:08 +0000
+  title: 'Windows Server : voici les nouveautés et changements des mises à jour de
+    décembre 2026'
+  link: https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/
+  date: Mon, 14 Dec 2026 14:49:27 +0000
 - source: IT-Connect
-  title: 'OutsideIn : la protection cachée de Windows 11 qui bloque même les admins
-    a déjà été contournée'
-  link: https://www.it-connect.fr/outsidein-windows-11-protection-processus/
-  date: Mon, 07 Dec 2026 12:36:00 +0000
+  title: 'Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel'
+  link: https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/
+  date: Mon, 14 Dec 2026 10:23:45 +0000
 - source: Korben
-  title: z86 - Le Pentium Pro est de retour sur FPGA
-  link: https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 07 Dec 2026 14:21:56 +0100
+  title: Je vais offrir un Kodak SlideTag à Korben pour Noël, mais ne lui dites surtout
+    pas !
+  link: https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 14 Dec 2026 18:18:54 +0100
 - source: Korben
-  title: Faille Exchange exploitée dans OWA - La parade et son piège
-  link: https://korben.info/exchange-zero-day-owa-mitigation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 07 Dec 2026 14:09:53 +0100
+  title: Apple changerait les puces de ses serveurs d'IA en 2027
+  link: https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 14 Dec 2026 18:02:04 +0100
 - source: Korben
-  title: Synaptics tente de tuer Vino, le pilote libre pour DisplayLink
-  link: https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 07 Dec 2026 13:52:31 +0100
+  title: iFixit Workbench, un carnet d'entretien gratuit pour vos appareils et votre
+    voiture
+  link: https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 14 Dec 2026 17:55:56 +0100
 - source: Korben
-  title: Télé Hisense - Le mouchard qui écoute ce que vous regardez
-  link: https://korben.info/hisense-vidaa-acr-nexxen.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 07 Dec 2026 09:34:30 +0100
+  title: Arc lâche Mac et Windows le 22 décembre - Ce qu'il faut sauver
+  link: https://korben.info/arc-fin-22-decembre.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 14 Dec 2026 13:49:44 +0100
 - source: Korben
-  title: Zimbra - Changer de mot de passe ne ferme pas la porte
-  link: https://korben.info/zimbra-failles-boites-mail.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
-  date: Mon, 07 Dec 2026 09:21:29 +0100
+  title: Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu
+  link: https://korben.info/portable-markdown-pmd.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal
+  date: Mon, 14 Dec 2026 11:16:37 +0100
 - source: ZDnet
-  title: 83% des entreprises suppriment des données pour réduire leurs coûts, et la
-    plupart le regrettent
-  link: https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1
-  date: Mon, 7 Dec 2026 04:12:33 GMT
+  title: Cette alternative open source à Facebook a attiré 98 000 utilisateurs en
+    seulement 3 jours, voici pourquoi
+  link: https://www.zdnet.fr/actualites/cette-alternative-open-source-a-facebook-a-attire-98-000-utilisateurs-en-seulement-3-jours-voici-pourquoi-510100.htm#xtor=RSS-1
+  date: Mon, 14 Dec 2026 08:12:39 GMT
 - source: ZDnet
-  title: Le bug permettant d'obtenir de l'argent à l'infini dans GTA VI existe bel
-    et bien, mais probablement plus pour longtemps
-  link: https://www.zdnet.fr/actualites/le-bug-permettant-dobtenir-de-largent-a-linfini-dans-gta-vi-existe-bel-et-bien-mais-probablement-plus-pour-longtemps-509422.htm#xtor=RSS-1
-  date: Mon, 7 Dec 2026 04:12:56 GMT
+  title: 'Osez l''IA : Bercy relance ses 600 ambassadeurs pour convertir enfin les
+    PME'
+  link: https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1
+  date: Mon, 14 Dec 2026 07:12:31 GMT
 - source: ZDnet
-  title: 'Attention à toi, Whoop : les ventes du Fitbit Air sans écran et du Garmin
-    Cirqa battent tous les records'
-  link: https://www.zdnet.fr/actualites/attention-a-toi-whoop-les-ventes-du-fitbit-air-sans-ecran-et-du-garmin-cirqa-battent-tous-les-records-509419.htm#xtor=RSS-1
-  date: Mon, 7 Dec 2026 04:12:02 GMT
+  title: 'Analyse des sentiments sans recours au cloud : la démo de HP sur un mini-PC...
+    à 8 300 €'
+  link: https://www.zdnet.fr/informatique/analyse-des-sentiments-sans-recours-au-cloud-la-demo-de-hp-sur-un-mini-pc-a-8-300-e-510021.htm#xtor=RSS-1
+  date: Mon, 14 Dec 2026 07:12:26 GMT
 - source: ZDnet
-  title: « YouTube Recap » est de retour et remonte jusqu'en 2020, comment consulter
-    le vôtre
-  link: https://www.zdnet.fr/actualites/youtube-recap-est-de-retour-et-remonte-jusquen-2020-comment-consulter-le-votre-509413.htm#xtor=RSS-1
-  date: Mon, 7 Dec 2026 03:12:06 GMT
+  title: Pourquoi Microsoft ne parle plus du tout de « Windows Recall » ?
+  link: https://www.zdnet.fr/actualites/pourquoi-microsoft-ne-parle-plus-du-tout-de-windows-recall-510091.htm#xtor=RSS-1
+  date: Mon, 14 Dec 2026 05:12:31 GMT
 - source: ZDnet
-  title: '« Collecter maintenant, décrypter plus tard » : l''avertissement sur la
-    cryptographie post-quantique expliqué (très) simplement'
-  link: https://www.zdnet.fr/actualites/collecter-maintenant-decrypter-plus-tard-lavertissement-sur-la-cryptographie-post-quantique-explique-tres-simplement-509401.htm#xtor=RSS-1
-  date: Mon, 7 Dec 2026 03:12:44 GMT
+  title: 'Proqcima : l’État triple la mise sur trois pépites quantiques et vise 1
+    024 qubits en 2032'
+  link: https://www.zdnet.fr/actualites/proqcima-letat-triple-la-mise-sur-trois-pepites-quantiques-et-vise-1-024-qubits-en-2032-510084.htm#xtor=RSS-1
+  date: Mon, 14 Dec 2026 03:12:40 GMT
 - source: BleepingComputer
-  title: HashiCorp GitHub breach exposes keys used to publish software
-  link: https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
-  date: Mon, 07 Dec 2026 13:25:28 -0500
+  title: Hackers poison Popup Maker plugin feed to backdoor WordPress websites
+  link: https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
+  date: Mon, 14 Dec 2026 16:56:54 -0500
 - source: BleepingComputer
-  title: 'Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem'
-  link: https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/
-  date: Mon, 07 Dec 2026 10:00:10 -0500
+  title: Official Windows Mailbird installer compromised to push malware
+  link: https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
+  date: Mon, 14 Dec 2026 15:59:49 -0500
 - source: BleepingComputer
-  title: DoorDash hack allegedly exposed 274 million email addresses
-  link: https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/
-  date: Mon, 07 Dec 2026 09:51:42 -0500
+  title: Critical Python fastcore flaw unpatched 5 months after disclosure
+  link: https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/
+  date: Mon, 14 Dec 2026 14:32:22 -0500
 - source: BleepingComputer
-  title: TeamViewer urges customers to patch max severity RCE chain
-  link: https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
-  date: Mon, 07 Dec 2026 07:21:42 -0500
+  title: Akira ransomware disrupted in global takedown of 300 servers, domains
+  link: https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/
+  date: Mon, 14 Dec 2026 11:36:17 -0500
 - source: BleepingComputer
-  title: NRG Energy discloses data breach exposing customer information
-  link: https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/
-  date: Mon, 07 Dec 2026 06:18:27 -0500
+  title: 'Backup is now a security control: Building the 2027 MSP stack'
+  link: https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/
+  date: Mon, 14 Dec 2026 10:01:11 -0500
 - source: TheHackernews
-  title: AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
-  link: https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
-  date: Mon, 07 Dec 2026 23:20:04 +0530
+  title: Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication
+  link: https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
+  date: Mon, 14 Dec 2026 22:31:55 +0530
 - source: TheHackernews
-  title: '⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP
-    Servers and More'
-  link: https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
-  date: Mon, 07 Dec 2026 21:42:42 +0530
+  title: Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware
+    Takedown
+  link: https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
+  date: Mon, 14 Dec 2026 22:22:05 +0530
 - source: TheHackernews
-  title: The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
-  link: https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
-  date: Mon, 07 Dec 2026 19:14:30 +0530
+  title: '⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake
+    AI Tools and More'
+  link: https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
+  date: Mon, 14 Dec 2026 21:07:39 +0530
 - source: TheHackernews
-  title: TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code
-    Execution
-  link: https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
-  date: Mon, 07 Dec 2026 18:26:26 +0530
+  title: Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator
+    Spyware Attacks
+  link: https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
+  date: Mon, 14 Dec 2026 18:46:33 +0530
 - source: TheHackernews
-  title: Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus
-    Spyware
-  link: https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html
-  date: Mon, 07 Dec 2026 17:09:40 +0530
+  title: Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows
+    and macOS
+  link: https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+  date: Mon, 14 Dec 2026 18:46:08 +0530
